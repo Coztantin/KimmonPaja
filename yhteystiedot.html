@@ -36,13 +36,13 @@
     <!-- Tästä alkaa sisältö, ensimmäinen ja kolmas tyhjiä sivupalkkeja myöhempää käyttöä varten...-->
     <main class="sisalto">
         <div class="vasen">
-          <!-- Tämä on vasen sivupalkki -->
+            <!-- Tämä on vasen sivupalkki -->
         </div>
         <article class="paasisalto">
             <section>
                 <h2>Yhteydenotto</h2>
                 <p>Voitte ottaa minuun yhteyttä monella eri tavalla! Suosin sähköpostia tai lomakkeen täyttöä!</p>
-                <table width="500">
+                <table class="taulukko">
                     <caption style="text-align: left;"><strong>Yhteystiedot:</strong></caption>
 
 
@@ -78,6 +78,8 @@
                     <p>
                         <label for="etunimi">Etunimi</label>
                         <input required placeholder="Kimmo" type="text" id="etunimi" name="Etunimi">
+                    </p>
+                    <p>
                         <label for="sukunimi">Sukunimi</label>
                         <input required placeholder="Orasratas" type="text" id="sukunimi" name="Sukunimi">
                     </p>
@@ -85,6 +87,8 @@
                         <label for="sähköposti">Sähköposti</label>
                         <input required placeholder="kimmon.paja@luukku.fi" type="email" id="sähköposti"
                             name="Sähköposti" autocomplete="email">
+                    </p>
+                    <p>
                         <label for="puhelinnro">Puhelinnumero</label>
                         <input required placeholder="0401234567" type="tel" id="puhelinnro" name="Puhelinnumero">
                     </p>
@@ -132,7 +136,7 @@
         </article>
 
         <div class="oikea">
-          <!-- Tämä on oikea sivupalkki -->
+            <!-- Tämä on oikea sivupalkki -->
         </div>
     </main>
 
