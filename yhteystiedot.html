@@ -29,7 +29,7 @@
         <ul>
             <li><a href="index.html">Etusivu</a></li>
             <li><a href="galleria.html">Galleria</a></li>
-            <li><a href="yhteystiedot.html">Yhteystiedot</a></li>
+            <li><a href="yhteystiedot.html" aria-current="page">Yhteystiedot</a></li>
         </ul>
     </nav>
 
@@ -86,7 +86,7 @@
                         <input required placeholder="kimmon.paja@luukku.fi" type="email" id="sähköposti"
                             name="Sähköposti" autocomplete="email">
                         <label for="puhelinnro">Puhelinnumero</label>
-                        <input required placeholder="0401234567" type="tel" id="nro" name="Puhelinnumero">
+                        <input required placeholder="0401234567" type="tel" id="puhelinnro" name="Puhelinnumero">
                     </p>
                     <!--Lisätiedot-->
 
@@ -106,7 +106,7 @@
                     <p>
                         <label for="viesti">Mitä asiasi koskee?</label><br>
                         <textarea required placeholder="Kirjoita tähän viestisi..." id="viesti" name="Viesti" rows="10"
-                            cols="100"></textarea>
+                            cols="20"></textarea>
                     </p>
                     <fieldset>
                         <legend>Toivottu yhteydenottotapa:</legend>
@@ -117,8 +117,8 @@
                         <input type="radio" id="puhelin" name="yhteydenottotapa" value="puhelin">
                         <label for="puhelin">Puhelin</label><br>
 
-                        <input type="radio" id="viesti" name="yhteydenottotapa" value="viesti">
-                        <label for="viesti">Viesti tai Whatsapp</label>
+                        <input type="radio" id="viesti-whatsapp" name="yhteydenottotapa" value="viesti">
+                        <label for="viesti-whatsapp">Viesti tai Whatsapp</label>
                     </fieldset>
                     <p>
                         <a href="tietosuoja.html">Tutustu tietosuojaselosteeseen</a>
