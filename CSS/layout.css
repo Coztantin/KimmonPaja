@@ -107,6 +107,7 @@ body {
 .vakionavi a:focus-visible {
     background-color: rgb(190,145,95);
     text-decoration:underline;
+    border-radius: 10px;
 }
 .vakionavi a[aria-current="page"] {   /* UUSI: nykyisen sivun korostus */
     background-color: rgb(150, 95, 45);
@@ -126,8 +127,7 @@ body {
 
 .vasen {
     grid-column: 1;
-    border-right: 3px solid black;
-
+   
 }
 .paasisalto {
     padding: 12px;
@@ -138,11 +138,12 @@ body {
 
 .oikea {
     grid-column: 3;
-    border-left: 3px solid black;
+   
 }
 
 .kuvat {
     padding: 10px;
+    border-radius: 10px;
     img {
         max-width: 250px;
         width: 100%;
@@ -174,7 +175,7 @@ footer {
     padding: 12px;
     background-color:blanchedalmond;
     border: 2px solid rgb(80,60,40);
-    border-radius: 8px;
+    border-radius: 10px;
 }
 
 .kuvakortti img {
@@ -183,10 +184,11 @@ footer {
     height: 300px;
     aspect-ratio: auto;
     object-fit: scale-down;
-    border-radius: 8px;
+    border-radius: 10px;
 }
 .kuvakortti p {
-    margin: 0;
+    text-align: center;
+    margin: 5px;
 }
 
 /* Uniikki id kilvelle, koska muut kuvat on yksittäisiä */
@@ -200,19 +202,22 @@ footer {
     width: 50%;
     height: 250px;
     object-fit: contain;
+    border-radius: 10px;
     min-width: 0;
 }
 #kilpitekstit {
     margin-top: 8px;
 }
 
-/* Video juttuja */
+/* Video juttuja, aivan turha lopussa, koska en tule käyttää
 #ainutvideo {
     display:grid;
     justify-content:center;
     align-items:center;
 
 }
+*/
+
 /* Lomakejuttuja */
 form {
     max-width: 800px;
@@ -255,8 +260,8 @@ textarea {
     }
 
     .logo {
-        width: 60px;
-        height: 60px;
+        width: 65px;
+        height: 65px;
     }
 
     .brandi h1 {
@@ -274,7 +279,7 @@ textarea {
 
     .slogan::before,
     .slogan::after {
-        margin: 0 3px;
+        margin: 0 1px;
     }
 
 
@@ -290,9 +295,10 @@ textarea {
     }
 
 
-    /* PÄÄSISÄLTÖ */
 
-    .sisalto {
+    /* Pääsisällön muotoilu puhelimelle, jossa sivupalkit ovat piilotettu */
+
+    .sisalto {  /* Mobiililaitteisiin ei saa isompaa tilaa, muutetaa koko */
         grid-template-columns: minmax(0, 1fr);
         gap: 12px;
         padding: 12px;
@@ -301,8 +307,7 @@ textarea {
     .vasen {
         grid-column: 1;
         border-right: none;
-        border-bottom: 2px solid black;
-        padding-bottom: 10px;
+        padding-bottom: 3px;
     }
 
     .paasisalto {
@@ -313,8 +318,7 @@ textarea {
     .oikea {
         grid-column: 1;
         border-left: none;
-        border-top: 2px solid black;
-        padding-top: 10px;
+        padding-top: 3px;
     }
 
 
@@ -331,10 +335,10 @@ textarea {
     }
 
 
-    /* KILPIKUvat */
+    /* KILPIKuvat */
 
     #kilpikuvat {
-        flex-direction: column;
+        flex-direction: row;
     }
 
     #kilpikuvat img {
